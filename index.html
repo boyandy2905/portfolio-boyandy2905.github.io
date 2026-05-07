@@ -1,0 +1,279 @@
+<!-- https://youtu.be/_xkSvufmjEs?si=mh-MXT2ZdUasYAYn&t=3416 -->
+<!-- adobe.ly/2GAgF93 -->
+<!-- https://scrimba.com/build-and-deploy-your-portfolio-c012 -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="../img/face.jpg">
+
+    <!-- Help auto scale for desktop & mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sehoon Kim Portfolio Website</title>
+
+    <!-- Normalize the difference across browsers  https://necolas.github.io/normalize.css/ -->
+    <link rel="stylesheet" href="external/normalize.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css"
+        integrity="sha256-46qynGAkLSFpVbEBog43gvNhfrOj+BmwXdxFgVK/Kvc=" crossorigin="anonymous" />
+
+    <!-- https://fonts.google.com/selection/embed -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <!-- alt text can be blank since the logo is purely decorative and putting something like logo isn't actually helpful -->
+            <img src="img/cout.jpg" alt="">
+        </div>
+        <button class="nav-toggle" aria-label="toggle navigation">
+            <span class="hamburger"></span>
+        </button>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item"> <a href="#home" class="nav__link">Home</a> </li>
+                <li class="nav__item"> <a href="#skills" class="nav__link">Skills</a> </li>
+                <li class="nav__item"> <a href="#about" class="nav__link">About Me</a> </li>
+                <li class="nav__item"> <a href="#projects" class="nav__link">Projects</a> </li>
+                <li class="nav__item"> <a href="#resume" class="nav__link">Resume</a> </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Theme and Language Toggle Buttons -->
+    <div class="controls">
+        <button class="theme-toggle" aria-label="toggle theme" title="Toggle Dark/Bright">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button class="language-toggle" aria-label="toggle language" title="Toggle English/Korean">
+            <span>EN</span>
+        </button>
+    </div>
+
+    <!-- Introduction -->
+
+    <section class="intro" id="#home">
+        <div class="intro-bg">
+            <iframe src="webgl/for_fun.html"></iframe>
+        </div>
+        <h1 class="section__title section__title--intro">
+            Hi, I am <strong>Sehoon Kim</strong>
+        </h1>
+        <p class="section__subtitle section__subtitle--intro">Student/Designer & Player</p>
+        <img src="img/face.jpg" alt="a picture of Sehoon Kim smiling" class="intro__img" />
+    </section>
+
+    <!-- My Services -->
+    <section class="my-services" id="skills">
+        <h2 class="section__title section__title--services">What I Learning</h2>
+        <div class="services">
+            <div class="service">
+                <h3>Graphics Programming</h3>
+                <p>
+                    I have experience implementing real-time
+                    graphics techniques using OpenGL and
+                    WebGL-compatible rendering. My work includes
+                    Procedural Mesh Generation, Fog Effects, Toon
+                    Shading, Shadow Mapping, and Procedural Noise.
+                </p>
+            </div>
+
+            <div class="service">
+                <h3>C++ Programming</h3>
+                <p>
+                    I use C++ to build interactive graphics programs,
+                    implement mathematical systems, and write organized,
+                    performance-conscious code. I am familiar with
+                    object-oriented programming, data structures, debugging,
+                    and algorithmic problem-solving.
+                </p>
+            </div>
+
+            <div class="service">
+                <h3>Game Development</h3>
+                <p>
+                    I am interested in creating interactive gameplay
+                    systems and visual experiences. Through coursework
+                    and personal projects, I have practiced building
+                    demos, tuning parameters, and designing systems
+                    that respond to user input.
+                </p>
+            </div>
+        </div>
+
+        <a href="#projects" class="btn">Projects</a>
+    </section>
+
+    <!-- About Me -->
+    <section class="about-me" id="about">
+        <h2 class="section__title section__title--about">Who I am</h2>
+        <p class="section__subtitle section__subtitle--about">
+            CS student focused on game programming and real-time graphics & C++ Programmer
+        </p>
+
+        <div class="about-me__body">
+            <p>
+                I am Sehoon Kim, a student at Keimyung University
+                in the DigiPen-KMU program. I am studying computer
+                science, game development, computer graphics,
+                mathematics, and physics.
+            </p>
+            <p>
+                I am interested in both game design and programming.
+                Through team projects and coursework, I am learning
+                how to create interactive experiences that combine
+                gameplay, visuals, and player feedback.
+            </p>
+        </div>
+        <img src="img/tall.jpg" alt="picture of Sehoon Kim" class="about-me__img" />
+    </section>
+
+    <!-- My Portfolio -->
+    <section class="my-projects" id="projects">
+        <h2 class="section__title section__title--projects">My Projects</h2>
+        <p class="section__subtitle section__subtitle--projects">
+            A selection of my range of projects
+        </p>
+        <div class="portfolio">
+            <a href="portfolio/01_hello.html" class="portfolio__item">
+                <img src="img/portfolio_thumbnails/01_hello.jpg" alt="" class="portfolio__img" />
+            </a>
+            <a href="portfolio/02_meshes.html" class="portfolio__item">
+                <img src="img/portfolio_thumbnails/02_meshes.jpg" alt="" class="portfolio__img" />
+            </a>
+            <a href="portfolio/03_fog.html" class="portfolio__item">
+                <img src="img/portfolio_thumbnails/03_fog.jpg" alt="" class="portfolio__img" />
+            </a>
+            <a href="portfolio/04_toon.html" class="portfolio__item">
+                <img src="img/portfolio_thumbnails/04_toon.jpg" alt="" class="portfolio__img" />
+            </a>
+            <a href="portfolio/05_shadow.html" class="portfolio__item">
+                <img src="img/portfolio_thumbnails/05_shadow.jpg" alt="" class="portfolio__img" />
+            </a>
+            <a href="portfolio/06_value.html" class="portfolio__item">
+                <img src="img/portfolio_thumbnails/06_value.jpg" alt="" class="portfolio__img" />
+            </a>
+            <a href="portfolio/07_gradient.html" class="portfolio__item">
+                <img src="img/portfolio_thumbnails/07_gradient.jpg" alt="" class="portfolio__img" />
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="my-resume" id="resume">
+        <h2 class="section__title section__title--resume">Resume</h2>
+        <a target="_blank" href="docs/Resume Sehoon Kim.pdf"><i class="far fa-file-pdf"></i> PDF</a>
+
+        <div class="resume-section">
+            <h3>Experience</h3>
+            <div class="resume-item">
+                <p>
+                    <b>Student, Keimyung University</b></br>
+                    Mar 2025 - Present</br>
+                    <em>Daegu, KR</em></br>
+                    Continuing undergraduate studies focused on
+                    computer science, game development, real-time
+                    graphics, mathematics, and physics.
+                </p>
+            </div>
+
+            <div class="resume-item">
+                <p>
+                    <b>Military Service</b></br>
+                    Feb 2023 - Aug 2024</br>
+                    <em>Namyangju, Gyeonggi, KR</em></br>
+                    Completed mandatory military service, developing
+                    discipline, responsibility, teamwork, and
+                    the ability to adapt to structured environments.
+                </p>
+            </div>
+
+            <div class="resume-item">
+                <p>
+                    <b>Student, Keimyung University</b></br>
+                    Mar 2022 - Dec 2022 (9 months)</br>
+                    <em>Daegu, KR</em></br>
+                    Began undergraduate coursework in programming,
+                    computing fundamentals, linear algebra, and
+                    interactive media.
+                </p>
+            </div>
+
+            <h3>Projects</h3>
+            <div class="resume-item">
+                <p>
+                    <b>Design - GAM200/GAM250, Prototype - RAGTAG</b></br>
+                    Sep 2025 - Present</br>
+                    <em>Daegu, KR</em></br>
+                    Working on game design for a prototype project,
+                    focusing on gameplay concepts, player experience,
+                    iteration, and team-based development.
+                </p>
+            </div>
+
+            <div class="resume-item">
+                <p>
+                    <b>Design - GAM150, 45s - I'm Here</b></br>
+                    Mar 2025 - Jun 2025 (4 months)</br>
+                    <em>Daegu, KR</em></br>
+                    Designed gameplay and interactive elements for
+                    a short game project, practicing rapid prototyping,
+                    design communication, and project iteration.
+                </p>
+            </div>
+
+            <h3>Education(Student)</h3>
+            <div class="resume-item">
+                <p>
+                    <b>Keimyung University / DigiPen-KMU Program</b></br>
+                    Mar 2025 - Present</br>
+                    <em>Daegu, KR</em></br>
+                    Coursework includes C++ Programming, Data Structures,
+                    Computer Graphics, Game Development, Mathematics, and Physics.
+                </p>
+            </div>
+
+            <div class="resume-item">
+                <p>
+                    <b>Keimyung University / DigiPen-KMU Program</b></br>
+                    Mar 2022 - Dec 2022 (9 months)</br>
+                    <em>Daegu, KR</em></br>
+                    Coursework included p5.js, binary systems, linear
+                    algebra, foundational computing topics, etc.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- /Resume Section -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="mailto:sehoon.kim@digipen.edu" class="footer__link">sehoon.kim@digipen.edu</a>
+        <ul class="social-list">
+            <li class="social-list__item">
+                <a class="social-list__link" href="https://www.linkedin.com/in/sehoon-kim-7ba184408/">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </li>
+            <li class="social-list__item">
+                <a class="social-list__link" href="https://github.com/boyandy2905">
+                    <i class="fab fa-github"></i>
+                </a>
+            </li>
+            <!-- Want to list more? search : https://fontawesome.com/v5/search?ic=brands -->
+        </ul>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>
